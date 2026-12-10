@@ -4,4 +4,6 @@ git commands :
     git commit -m "Custom message" to commit our changes with our message
     git status to check file status 
     git remote -v to check remote on git
+    git log is to check commit history on current branch
+    git push(if you are not dealing with any other branch or remote) or git push origin main is to push our commits on the Github Repository
     
