@@ -1,0 +1,7 @@
+git commands :
+    git add . or file name specifically to add that file to staging area
+    git clone to clone a git repo in our local machine
+    git commit -m "Custom message" to commit our changes with our message
+    git status to check file status 
+    git remote -v to check remote on git
+    
