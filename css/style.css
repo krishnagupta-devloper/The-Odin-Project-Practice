@@ -1,0 +1,31 @@
+h1{
+    color: rgb(255, 84, 84);
+}
+
+*{
+    color: rgb(97, 125, 37);
+}
+
+/* Type Selector, Class Selector, ID Selector, How to group Selectors, Chaining Selectors, Can't Chain Type Selectors, Combinator, Descendent Combinator*/
+
+body{
+    background-color: beige;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
