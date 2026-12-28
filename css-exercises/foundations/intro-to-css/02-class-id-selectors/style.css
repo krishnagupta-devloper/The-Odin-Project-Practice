@@ -1,0 +1,18 @@
+.odd{
+    background-color: pink;
+    font-family: Verdana, "DejaVu Sans" , sans-serif;
+}
+
+.adjust-size{
+    font-size :24px;
+}
+
+#Second-element{
+    color:blue;
+    font-size: 36px;
+}
+
+#background{
+    background-color: #00EE00;
+    font-size: 24px;
+}
