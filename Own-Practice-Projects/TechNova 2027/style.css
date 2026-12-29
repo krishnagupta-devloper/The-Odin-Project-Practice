@@ -1,0 +1,126 @@
+#Title, #Sub-Title{
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #121212;
+    font-family: Arial, sans-serif;
+    
+}
+#header > .header-links{
+    font-size: 16px;
+    font-weight: normal;
+    text-align: left;
+    color:#4fc3f7;
+}
+
+#Title{
+    font-size: 36px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color:#ffffff;
+}
+
+#Sub-Title{
+    font-size: 18px;
+    font-weight: normal;
+    font-style: italic;
+    color:#eeeeee;
+}
+
+.Coding, .Gaming, .Design{
+    text-align: left;
+    font-weight: bold;
+    font-size: 28px;
+    font-family: Arial, sans-serif;
+    }
+.Coding{
+    color: #66bb6a;
+}
+
+.Gaming{
+    color:#ff8a65;
+}
+
+.Design{
+    color:#ba68c8;
+}
+
+.zd{
+    color:#9e9e9e;
+    font-size: 16px;
+    font-weight: normal;
+    font-style: italic;
+    text-align: left;
+}
+.title{
+    font-weight: bold;
+    font-size: 20px;
+}
+.code-sprint .title{
+    color:gold;
+}
+.bug-hunt .title{
+    color:#ffffff;
+}
+.bgmi-showdown .title{
+    color:#ff5252;
+}
+.chess-blitz .title{
+    color:#777777;
+}
+.poster-battle .title{
+    color:#ff80ab;
+}
+.ui-makeover .title{
+    color:#ffffff;
+}
+
+.time{
+    font-size: 16px;
+    font-weight: bold;
+    text-align: left;
+    color:#eeeeee;
+}
+
+.venue, .prize{
+    font-weight: normal;
+    text-align: left;
+    color: #eeeeee;   
+}
+
+.link{
+    font-size: 16px;
+    font-weight: normal;
+    text-decoration: underline;
+    text-align:left;
+    color:#80cbc4;
+}
+
+.bgmi-showdown .link,.chess-blitz .link{
+    text-decoration: line-through;
+}
+
+.code-sprint,.bgmi-showdown,.poster-battle{
+    background-color: #2a2a40;
+}
+
+.footer, .footer-link{
+    font-size:14px;
+    text-align: left;
+    font-weight: normal;
+}
+
+.footer{
+    color:#eeeeee;
+}
+
+.footer-link{
+    color:#ffab40;
+    text-decoration: underline;
+}
+
+.bgmi-showdown .time, .bgmi-showdown .venue, .bgmi-showdown .prize, .bgmi-showdown .link, .chess-blitz .time, .chess-blitz .venue , .chess-blitz .prize , .chess-blitz .link{
+    color:#777777;
+}
